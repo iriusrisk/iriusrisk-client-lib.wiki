@@ -2,7 +2,7 @@
 This wiki contains the documentation to be able to integrate with IriusRisk REST API from your java code.
 
 ## API
-- [Token](https://github.com/iriusrisk/iriusrisk-client-lib/wiki/TokenApi.md)
+- [Token](https://github.com/iriusrisk/iriusrisk-client-lib/wiki/TokenApi)
 - [Users](UsersApi.md)
 - [Roles](RolesApi.md)
 - [Business Units](BusinessUnitsApi.md)
