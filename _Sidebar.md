@@ -1,2 +1,2 @@
-[**API Endpoints**](BusinessUnitsApi)
-[**Models**](ArchitectureDiagram)
+[**API Endpoints**](ApiEndpoints)
+[**Models**](Models)
