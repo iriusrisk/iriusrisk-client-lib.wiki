@@ -1,5 +1,3 @@
-[TOC]
-
 # Welcome to the IriusRisk REST API Java client wiki
 This wiki contains the documentation to be able to integrate with IriusRisk REST API from your java code.
 
