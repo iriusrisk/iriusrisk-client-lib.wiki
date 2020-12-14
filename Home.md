@@ -1,4 +1,4 @@
-# Welcome to the IriusRisk REST API Java client wiki
+# Welcome to the wiki of IriusRisk REST API Java client
 This wiki contains the documentation to be able to integrate with IriusRisk REST API from your java code.
 
 All URIs are relative to *https://demo.iriusrisk.com/api/v1*
